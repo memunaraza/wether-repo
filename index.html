@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animated Weather Forecast</title>
+  <!-- Link to External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="animated-heading">Weekly Weather Forecast Report</h1>
+
+  <table class="weather-table fade-in">
+    <thead>
+      <tr>
+        <th>DAY</th>
+        <th>SUNNY</th>
+        <th>RAINY</th>
+        <th>WINDY</th>
+        <th>HUMID</th>
+        <th>SHARE</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td data-label="Day">Monday</td>
+        <td data-label="Sunny" class="sun"></td>
+        <td data-label="Rainy"></td>
+        <td data-label="Windy"></td>
+        <td data-label="Humidity">20%</td>
+        <td data-label="Share"><button class="report-btn">Your Report</button></td>
+      </tr>
+      <tr>
+        <td data-label="Day">Tuesday</td>
+        <td></td>
+        <td data-label="Rainy" class="rain"></td>
+        <td></td>
+        <td data-label="Humidity">10%</td>
+        <td data-label="Share"><button class="report-btn">Your Report</button></td>
+      </tr>
+      <tr>
+        <td data-label="Day">Wednesday</td>
+        <td data-label="Sunny" class="sun"></td>
+        <td></td>
+        <td></td>
+        <td data-label="Humidity">5%</td>
+        <td data-label="Share"><button class="report-btn">Your Report</button></td>
+      </tr>
+      <tr>
+        <td data-label="Day">Thursday</td>
+        <td></td>
+        <td></td>
+        <td data-label="Windy" class="wind"></td>
+        <td data-label="Humidity">30%</td>
+        <td data-label="Share"><button class="report-btn">Your Report</button></td>
+      </tr>
+      <tr>
+        <td data-label="Day">Friday</td>
+        <td></td>
+        <td data-label="Rainy" class="rain"></td>
+        <td></td>
+        <td data-label="Humidity">40%</td>
+        <td data-label="Share"><button class="report-btn">Your Report</button></td>
+      </tr>
+      <tr>
+        <td data-label="Day">Saturday</td>
+        <td></td>
+        <td></td>
+        <td data-label="Windy" class="wind"></td>
+        <td data-label="Humidity">33%</td>
+        <td data-label="Share"><button class="report-btn">Your Report</button></td>
+      </tr>
+      <tr>
+        <td data-label="Day">Sunday</td>
+        <td data-label="Sunny" class="sun"></td>
+        <td></td>
+        <td></td>
+        <td data-label="Humidity">22%</td>
+        <td data-label="Share"><button class="report-btn">Your Report</button></td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
